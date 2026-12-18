@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.icraze.fullbright.mixins",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "FullbrightMixin",
+    "UnitDoubleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

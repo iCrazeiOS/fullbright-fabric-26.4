@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "fullbright",
+  "version": "${version}",
+  "name": "Fullbright",
+  "description": "Toggles maximum brightness (fullbright) with a keybind.",
+  "authors": [
+    "icraze"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.icraze.fullbright.Fullbright"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "fullbright.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
